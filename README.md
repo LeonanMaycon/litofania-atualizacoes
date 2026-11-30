@@ -1,12 +1,15 @@
-# Litofania
+<p align="center"><img src="https://raw.githubusercontent.com/LeonanMaycon/litofania-atualizacoes/main/icone.png" width="96" alt=""></p>
 
-**Transforme fotos em peças de litofania prontas para imprimir.** Você escolhe o produto, coloca as fotos
-e o Litofania gera o projeto completo para o Bambu Studio: peças posicionadas, placas separadas e
-configurações de impressão já ajustadas.
+<h1 align="center">Revela</h1>
+<p align="center"><b>A foto aparece quando a luz acende.</b></p>
+
+O **Revela** transforma fotos em peças de **litofania** prontas para imprimir. Você escolhe o produto,
+coloca as fotos e o app gera o projeto completo para o Bambu Studio: peças posicionadas, placas separadas
+e configurações de impressão já ajustadas.
 
 ## ⬇️ Download
 
-**[Baixar o Litofania para Windows](https://github.com/LeonanMaycon/litofania-atualizacoes/releases/latest/download/Litofania-Setup.exe)**
+**[Baixar o Revela para Windows](https://github.com/LeonanMaycon/litofania-atualizacoes/releases/latest/download/Revela-Setup.exe)**
 (sempre a versão mais recente)
 
 Todas as versões e o que mudou em cada uma: [Releases](https://github.com/LeonanMaycon/litofania-atualizacoes/releases).
@@ -36,7 +39,7 @@ Todas as versões e o que mudou em cada uma: [Releases](https://github.com/Leona
 
 ## Instalação
 
-1. Baixe e abra o `Litofania-Setup.exe`.
+1. Baixe e abra o `Revela-Setup.exe`.
 2. Se o Windows mostrar *"O Windows protegeu o computador"*, clique em **Mais informações → Executar assim mesmo**.
 3. Siga o instalador. Não precisa de permissão de administrador.
 4. No app, abra **Configurações** e escolha a sua impressora e o filamento.
@@ -50,10 +53,13 @@ o app. Você recebe uma chave de licença: é só colar no app e clicar em **Ati
 
 ## Seus dados
 
-As configurações ficam em `%APPDATA%\Litofania` e os pedidos em **Documentos\Litofania\Pedidos**.
+As configurações ficam em `%APPDATA%\Revela` e os pedidos em **Documentos\Revela\Pedidos**.
 As fotos dos clientes **não saem do seu computador**: todo o processamento é feito localmente.
+
+> Quem usava o app com o nome antigo (**Litofania**, até a versão 1.0.1) não perde nada: na primeira
+> abertura do Revela, configurações, licença, calibração e pedidos são copiados automaticamente.
 
 ---
 
 <sub>Este repositório contém apenas os instaladores do app. Bambu Lab e Bambu Studio são marcas de seus
-respectivos donos. O Litofania é compatível com o Bambu Studio, mas não é afiliado à Bambu Lab.</sub>
+respectivos donos. O Revela é compatível com o Bambu Studio, mas não é afiliado à Bambu Lab.</sub>
