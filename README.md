@@ -56,7 +56,7 @@ o app. Você recebe uma chave de licença: é só colar no app e clicar em **Ati
 As configurações ficam em `%APPDATA%\Revela` e os pedidos em **Documentos\Revela\Pedidos**.
 As fotos dos clientes **não saem do seu computador**: todo o processamento é feito localmente.
 
-> Quem usava o app com o nome antigo (**Litofania**, até a versão 1.0.1) não perde nada: na primeira
+> Quem usava o app com o nome antigo (**Litofania**) não perde nada: na primeira
 > abertura do Revela, configurações, licença, calibração e pedidos são copiados automaticamente.
 
 ---
